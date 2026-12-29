@@ -1,0 +1,29 @@
+{
+  "challenge": "Token Vendor",
+  "version": "1.0",
+  "startedAt": "2026-12-29T14:40:13Z",
+  "currentCheckpoint": "sell-tokens",
+  "currentQuestion": 0,
+  "checkpoints": {
+    "erc20-token": {
+      "status": "completed",
+      "completedAt": "2026-12-29T14:43:24Z",
+      "method": "answered"
+    },
+    "buy-tokens": {
+      "status": "completed",
+      "completedAt": "2026-12-29T14:47:16Z",
+      "method": "answered"
+    },
+    "ownable-withdraw": {
+      "status": "completed",
+      "completedAt": "2026-12-29T14:49:53Z",
+      "method": "answered"
+    },
+    "sell-tokens": {
+      "status": "completed",
+      "completedAt": "2026-12-29T14:53:12Z",
+      "method": "answered"
+    }
+  }
+}
