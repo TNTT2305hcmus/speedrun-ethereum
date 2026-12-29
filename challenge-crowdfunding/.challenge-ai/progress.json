@@ -1,0 +1,29 @@
+{
+  "challenge": "Crowdfunding App",
+  "version": "1.0",
+  "startedAt": "2026-12-29T14:13:45Z",
+  "currentCheckpoint": "receive-function",
+  "currentQuestion": 0,
+  "checkpoints": {
+    "contributing": {
+      "status": "completed",
+      "completedAt": "2026-12-29T14:17:09Z",
+      "method": "answered"
+    },
+    "withdrawing": {
+      "status": "completed",
+      "completedAt": "2026-12-29T14:19:57Z",
+      "method": "answered"
+    },
+    "state-machine": {
+      "status": "completed",
+      "completedAt": "2026-12-29T14:23:38Z",
+      "method": "answered"
+    },
+    "receive-function": {
+      "status": "completed",
+      "completedAt": "2026-12-29T14:26:31Z",
+      "method": "answered"
+    }
+  }
+}
